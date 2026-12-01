@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Zamówienia hurtowe</title>
+    <link rel="stylesheet" href="styl4.css">
+</head>
+<body>
+    <header>
+        <h1>Sieci komputerowe</h1>
+    </header>
+    <section id="lewa">
+        <h2>Aktualizacja i zamówienia materiałów</h2>
+
+        <p>Do wewnętrznego użytku firmy</p>
+
+        <img src="obraz.png" alt="sieć komputerowa">
+    </section>
+    <section id="prawa">
+        <table>
+            <tr>
+                <th>Produkt</th>
+                <th>Jednostka</th>
+                <th>Dostępna ilość</th>
+                <th>Aktualizacja</th>
+                <th>Zamówienie</th>
+            </tr>
+            <tr>
+                <td>Skrętka U/UTP drut</td>
+                <td>metr</td>
+                <td id="ilosc1">20</td>
+                <td><button type="button" onclick="aktualizuj('ilosc1')">Aktualizuj</button></td>
+                <td><button type="button" onclick="zamow('Skrętka U/UTP drut')">Zamów</button></td>
+            </tr>
+            <tr>
+                <td>Skrętka U/UTP linka</td>
+                <td>metr</td>
+                <td id="ilosc2">2</td>
+                <td><button type="button" onclick="aktualizuj('ilosc2')">Aktualizuj</button></td>
+                <td><button type="button" onclick="zamow('Skrętka U/UTP linka')">Zamów</button></td>
+            </tr>
+            <tr>
+                <td>Wtyki 8P8C</td>
+                <td>sztuki</td>
+                <td id="ilosc3">10</td>
+                <td><button type="button" onclick="aktualizuj('ilosc3')">Aktualizuj</button></td>
+                <td><button type="button" onclick="zamow('Wtyki 8P8C')">Zamów</button></td>
+            </tr>
+            <tr>
+                <td>Moduły Keystone</td>
+                <td>sztuki</td>
+                <td id="ilosc4">30</td>
+                <td><button type="button" onclick="aktualizuj('ilosc4')">Aktualizuj</button></td>
+                <td><button type="button" onclick="zamow('Moduły Keystone')">Zamów</button></td>
+            </tr>
+        </table>
+    </section>
+    <footer>
+        <a href="http://sieci.pl/" target="_blank">Nasza strona internetowa</a>
+
+        <p>Stronę przygotował: 235711</p>
+    </footer>
+    <script>
+        let idZamowienia = 0; 
+
+        function braki() {
+            for (let i = 1; i <= 4; i++) {
+                const komorka = document.getElementById("ilosc" + i);
+                const ilosc = parseInt(komorka.textContent);
+
+                if (ilosc === 0) {
+                    komorka.style.backgroundColor = "red";
+                } else if (ilosc >= 1 && ilosc <= 5) {
+                    komorka.style.backgroundColor = "yellow";
+                } else if (ilosc > 5 ) {
+                    komorka.style.backgroundColor = "honeydew";
+                } 
+            }
+        }
+
+        function aktualizuj(id) {
+            const ilosc2 = prompt("Podaj nową ilość");
+
+            document.getElementById(id).textContent = ilosc2;
+
+            braki();
+        }
+
+        function zamow(produkt) {
+            idZamowienia++;
+
+            alert("Zamówienie nr: " + idZamowienia + " Produkt: " + produkt);
+        }
+
+        braki();
+    </script>
+</body>
+</html>
