@@ -9,7 +9,7 @@ function nastepne() {
     if (aktualneZdjecie > 7)
         aktualneZdjecie = 1;
 
-    zdjecie.src = aktualneZdjecie + ".jpg";
+    zdjecie.src = "img/" + aktualneZdjecie + ".jpg";
 }
 
 function poprzednie() {
@@ -18,7 +18,7 @@ function poprzednie() {
     if (aktualneZdjecie < 1)
         aktualneZdjecie = 7;
 
-    zdjecie.src = aktualneZdjecie + ".jpg";
+    zdjecie.src = "img/" + aktualneZdjecie + ".jpg";
 }
 */
 
@@ -31,11 +31,11 @@ let aktualneZdjecie = 1;
 function nastepne() {
     aktualneZdjecie = aktualneZdjecie % 7 + 1;
 
-    zdjecie.src = aktualneZdjecie + ".jpg";
+    zdjecie.src = "img/" + aktualneZdjecie + ".jpg";
 }
 
 function poprzednie() {
     aktualneZdjecie = (aktualneZdjecie - 2 + iloscZdjec) % iloscZdjec + 1;
 
-    zdjecie.src = aktualneZdjecie + ".jpg";
+    zdjecie.src = "img/" + aktualneZdjecie + ".jpg";
 }
