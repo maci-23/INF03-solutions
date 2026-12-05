@@ -29,7 +29,7 @@ let iloscZdjec = 7;
 let aktualneZdjecie = 1;
 
 function nastepne() {
-    aktualneZdjecie = aktualneZdjecie % 7 + 1;
+    aktualneZdjecie = aktualneZdjecie % iloscZdjec + 1;
 
     zdjecie.src = "img/" + aktualneZdjecie + ".jpg";
 }
