@@ -1,11 +1,8 @@
 function licznik() {
-    let liczbaOwiedzin = localStorage.getItem("odwiedziny");
+    let liczbaOwiedzin = parseInt(localStorage.getItem("odwiedziny"));
 
-    if (liczbaOwiedzin === null) liczbaOwiedzin = 0;
-    
-    liczbaOwiedzin = parseInt(liczbaOwiedzin);
-    liczbaOwiedzin++;
-    
+    liczbaOwiedzin === null ? liczbaOwiedzin = 0 : liczbaOwiedzin++;
+ 
     localStorage.setItem("odwiedziny", liczbaOwiedzin);
 
     document.querySelector("#licznikWejsc").textContent = "Liczba wejść na stronę: " + liczbaOwiedzin;
