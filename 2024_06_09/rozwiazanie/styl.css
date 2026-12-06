@@ -3,17 +3,20 @@
     color: white;
 }
 
-header, footer {
+header,
+footer {
     background-color: maroon;
     text-align: center;
     padding: 2px;
 }
-#lewy, #srodkowy, #prawy {
+
+section {
     background-color: lightsalmon;
     height: 527px;
 }
 
-#lewy, #prawy {
+#lewy,
+#prawy {
     width: 15%;
     float: left;
 }
@@ -23,7 +26,8 @@ header, footer {
     float: left;
 }
 
-footer, #miniatury {
+footer,
+#miniatury {
     clear: both;
 }
 
