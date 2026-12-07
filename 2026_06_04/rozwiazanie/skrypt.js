@@ -41,7 +41,7 @@ function rezerwacja() {
 const zdjecieWycieczki = document.querySelector('#zdjecieWycieczki');
 const miejsceWycieczki = document.querySelector('#miejsceWycieczki');
 
-//Tablica obiektów wycieczki  Właściwości: obraz, miejsce.
+//Obiekt: wycieczki. Właściwości: obraz, miejsca.
 const wycieczki = [
     {obraz: '1.jpg', miejsce: 'Barcelona'},
     {obraz: '2.jpg', miejsce: 'Rzym'},
@@ -55,7 +55,7 @@ function poprzednie() {
 
     if (numerWycieczki < 0) numerWycieczki = 2;
 
-    zdjecieWycieczki.src = wycieczki[numerWycieczki].obraz;
+    zdjecieWycieczki.src = "img/" + wycieczki[numerWycieczki].obraz;
     miejsceWycieczki.textContent = wycieczki[numerWycieczki].miejsce;
 }
 
@@ -64,6 +64,6 @@ function nastepne() {
 
     if (numerWycieczki > 2) numerWycieczki = 0;
 
-    zdjecieWycieczki.src = wycieczki[numerWycieczki].obraz;
+    zdjecieWycieczki.src = "img/" + wycieczki[numerWycieczki].obraz;
     miejsceWycieczki.textContent = wycieczki[numerWycieczki].miejsce;
 }
