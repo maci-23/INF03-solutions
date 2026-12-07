@@ -6,15 +6,15 @@ Moje rozwiązania zadań praktycznych INF.03 – JavaScript i projekty dodatkowe
 
 ### 2026
 - Czerwiec 
-  - Zadanie 11 - [Atlas drzew](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_11/rozwiazanie)
-  - Zadanie 8 - [Wypożyczalnia gier | PoGRAJmy!](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_08/rozwiazanie)
-  - Zadanie 7 - [Zagraj w kółko i krzyżyk](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_07/rozwiazanie)
-  - Zadanie 6 - [Strefa pacjenta](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_06/rozwiazanie)
-  - Zadanie 4 - [Rezerwacje wycieczek](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_04/rozwiazanie)
   - Zadanie 3 - [Sklep meblowy](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_03/rozwiazanie)
+  - Zadanie 4 - [Rezerwacje wycieczek](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_04/rozwiazanie)
+  - Zadanie 6 - [Strefa pacjenta](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_06/rozwiazanie)
+  - Zadanie 7 - [Zagraj w kółko i krzyżyk](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_07/rozwiazanie)
+  - Zadanie 8 - [Wypożyczalnia gier | PoGRAJmy!](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_08/rozwiazanie)
+  - Zadanie 11 - [Atlas drzew](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_11/rozwiazanie)
 - Styczeń
-  - Zadanie 12 - [Studio tatuaży](https://github.com/maci-23/INF03-solutions/tree/main/2026_01_12/rozwiazanie)
   - Zadanie 3 - [Pola figur płaskich](https://github.com/maci-23/INF03-solutions/tree/main/2026_01_03/rozwiazanie)
+  - Zadanie 12 - [Studio tatuaży](https://github.com/maci-23/INF03-solutions/tree/main/2026_01_12/rozwiazanie)
     
 ### 2025
 - Czerwiec
