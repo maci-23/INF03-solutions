@@ -6,8 +6,9 @@ body {
     background-color: Linen;
 }
 
-
-aside, header, footer {
+aside, 
+header, 
+footer {
     background-color: steelblue;
     color: white;
     text-align: center;
