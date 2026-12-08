@@ -51,7 +51,7 @@ button:hover {
     background-color: navy;
 }
 
-#blok1, #blok2, #blok3 {
+main section {
     background-color: lightblue;
     margin-right: 80px;
     padding: 10px;
