@@ -1,16 +1,18 @@
 <!DOCTYPE html>
 <html lang="pl">
+
 <head>
     <meta charset="UTF-8">
     <title>Efekty obrazu</title>
     <link rel="stylesheet" href="styl.css">
 </head>
+
 <body>
     <header>
         <h2>Efekty na obrazach</h2>
     </header>
     <section>
-        <img src="pszczola.jpg" id="obraz1" alt="pszczoła na fioletowym kwiatku">
+        <img src="img/pszczola.jpg" alt="pszczoła na fioletowym kwiatku" id="obraz1">
         <br>
 
         <input type="radio" name="efekt" id="blur"> Blur<br>
@@ -20,21 +22,21 @@
         <button onclick="efekt1()">Zastosuj</button>
     </section>
     <section>
-        <img src="pomarancza.jpg" alt="drzewo pomarańczy" id="obraz2">
+        <img src="img/pomarancza.jpg" alt="drzewo pomarańczy" id="obraz2">
         <br>
-        
+
         <button onclick="kolor()">Kolorowy</button>
         <button onclick="czarnoBialy()">Czarno-biały</button>
     </section>
     <section>
-        <img src="owoce.jpg" alt="Kosz pełen owoców" id="obraz3">
+        <img src="img/owoce.jpg" alt="Kosz pełen owoców" id="obraz3">
 
         <input type="range" min="0" max="100" value="100" id="suwak1"><br>
 
         <button onclick="efekt3()">Zastosuj</button>
     </section>
     <section>
-        <img src="zolw.jpg" alt="Żółw w wodzie" id="obraz4">
+        <img src="img/zolw.jpg" alt="Żółw w wodzie" id="obraz4">
 
         <input type="range" min="0" max="250" id="suwak2"><br>
 
@@ -45,6 +47,8 @@
 
         <p>Stronę wykonał: maci</p>
     </footer>
+    
     <script src="skrypt.js"></script>
 </body>
+
 </html>
