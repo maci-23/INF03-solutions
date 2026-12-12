@@ -12,9 +12,8 @@ lista.addEventListener('click', function(event) {
     //W tym przypadku stała przyciskListy, będzie miała pierwszy znaleziony przycisk w kierunku góry, zaczynając od miejsca kliknięcia.
     const przyciskListy = event.target.closest("button");
 
-    if (przyciskListy) {
+    if (przyciskListy) 
         przyciskListy.closest("li").style.textDecoration = "line-through";
-    }
 });
 
 przycisk.addEventListener('click', function() {
