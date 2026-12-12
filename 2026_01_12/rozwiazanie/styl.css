@@ -13,7 +13,8 @@ body {
     text-align: center;
 }
 
-#naglowkowy1, aside {
+header:nth-of-type(1),
+aside {
     background-color: rosybrown;
     width: 30%;
     float: left;
@@ -24,7 +25,7 @@ aside {
     height: 350px;
 }
 
-#naglowkowy2 {
+header:nth-of-type(2) {
     background-color: rosybrown;
     width: 70%;
     height: 100px;
