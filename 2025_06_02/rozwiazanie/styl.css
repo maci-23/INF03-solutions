@@ -13,8 +13,8 @@ img {
     height: 610px;
 }
 
-header, 
-footer, 
+header,
+footer,
 nav {
     background-color: mediumpurple;
     color: white;
@@ -25,7 +25,7 @@ nav {
     float: left;
 }
 
-nav{
+nav {
     padding-top: 10px;
 }
 
@@ -56,10 +56,10 @@ li {
     padding: 10px;
 }
 
-li:nth-child(even){
+li:nth-child(even) {
     background-color: #DDCADD;
 }
 
-li:hover{
+li:hover {
     background-color: lavender;
 }
