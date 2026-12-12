@@ -11,7 +11,7 @@ btn.addEventListener("click", () => {
     const section = document.querySelector("section");
     const img = document.createElement("img");
 
-    img.src = fileName;
+    img.src = "img/" + fileName;
     img.alt = fileName;
     img.classList.add("miniatury");
 
