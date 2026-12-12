@@ -10,9 +10,8 @@ function oblicz() {
 
     const wynik = document.getElementById("wynik");
 
-    if (obraz.src.includes("2d.bmp")) {
+    if (obraz.src.includes("2d.bmp"))
         wynik.textContent = "Pole prostokąta wynosi: " + (a * b);
-    } else {
+    else
         wynik.textContent = "Pole trójkąta wynosi: " + ((a * b) / 2);
-    }
 }
