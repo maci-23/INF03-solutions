@@ -11,7 +11,8 @@ aside {
     float: left;
 }
 
-nav, main {
+nav, 
+main {
     width: 55%;
     float: right;
 }
@@ -28,7 +29,8 @@ main {
     float: left;
 }
 
-aside section, main {
+aside section, 
+main {
     height: 530px;
     overflow: auto;
 }
