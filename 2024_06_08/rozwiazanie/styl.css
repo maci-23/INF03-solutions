@@ -62,7 +62,8 @@ main section {
     display: block;
 }
 
-#blok2, #blok3 {
+#blok2, 
+#blok3 {
     display: none;
 }
 
