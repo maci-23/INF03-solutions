@@ -20,7 +20,7 @@ przycisk.addEventListener("click", function () {
 
     jolanta.classList.add("jolanta");
 
-    obraz.src = "Jolka.jpg";
+    obraz.src = "img/Jolka.jpg";
     obraz.alt = "Jolanta Nowak";
 
     paragraf.textContent = pole;
@@ -43,7 +43,7 @@ przycisk2.addEventListener("click", function () {
 
     krzysztof.classList.add("krzysztof");
 
-    obraz2.src = "Krzysiek.jpg";
+    obraz2.src = "img/Krzysiek.jpg";
     obraz2.alt = "Krzysztof Łukasiński";
 
     paragraf2.textContent = losowaOdpowiedz;
