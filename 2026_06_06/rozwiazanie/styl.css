@@ -2,7 +2,8 @@
     font-family: 'Trebuchet MS', sans-serif;
 }
 
-header, footer {
+header, 
+footer {
     background-color: #B17948;
     color: white;
     padding: 5px;
@@ -16,7 +17,8 @@ nav {
     clear: both;
 }
 
-#lewa1, #lewa2 {
+#lewa1, 
+#lewa2 {
     width: 40%;
     height: 200px;
     float: left;
