@@ -9,7 +9,7 @@ const opisyDrzew = ["Duże drzewo liściaste z gładką, szarą korą i gęstą,
     "Charakteryzuje się dłoniastymi liśćmi o pięciu łatkach, często z wyraźnymi wcięciami. Kwiaty klonu są zazwyczaj niepozorne, zebrane w baldachy lub grona, pojawiające się przed rozwojem liści wczesną wiosną. Owoce klonu to skrzydlaki, czyli nasiona zamknięte w długich, błoniastych osnówkach ułatwiających rozprzestrzenianie przez wiatr. Klony są szeroko rozpowszechnione na całym świecie i są cenione zarówno jako rośliny ozdobne, jak i źródło drewna.",
     "Magnolia to drzewo lub krzew o dużych, skórzastych liściach i pięknych, często pachnących kwiatach. Kwiaty magnolii mogą być białe, różowe lub fioletowe, czasem pełne, a czasem w baldachach. Owoce to czerwone lub różowe jagody. Magnolie są cenione za swój estetyczny wygląd i aromatyczne kwiaty, często stosowane w ogrodach i jako rośliny ozdobne."]
 
-const blokGlowny = document.getElementById("glowny");
+const blokGlowny = document.querySelector("main");
 
 function pokaz(indeks) {
     blokGlowny.innerHTML = "";
@@ -29,9 +29,8 @@ function pokaz(indeks) {
 function szukaj() {
     const nazwa = document.getElementById("nazwaDrzewa").value;
 
-    if (nazwyDrzew.includes(nazwa)) {
+    if (nazwyDrzew.includes(nazwa))
         pokaz(nazwyDrzew.indexOf(nazwa));
-    } else {
+    else
         blokGlowny.textContent = "Drzewa, o którym chcesz znaleźć informacje, nie ma w naszym Atlasie drzew.";
-    }
 }
