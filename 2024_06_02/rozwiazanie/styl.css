@@ -44,7 +44,8 @@ img {
     overflow: scroll;
 }
 
-.jolanta, .krzysztof {
+.jolanta, 
+.krzysztof {
     border-radius: 5px;
     width: 90%;
     height: 70px;
