@@ -15,13 +15,13 @@ section {
     height: 527px;
 }
 
-#lewy,
-#prawy {
+#lewa,
+#prawa {
     width: 15%;
     float: left;
 }
 
-#srodkowy {
+#srodkowa {
     width: 70%;
     float: left;
 }
@@ -61,7 +61,7 @@ button {
     animation: animacja 4s;
 }
 
-#srodkowy img {
+#srodkowa img {
     display: block;
     margin: auto;
     padding-top: 45px;
@@ -69,6 +69,6 @@ button {
     transition: transform 5s;
 }
 
-#srodkowy img:hover {
+#srodkowa img:hover {
     transform: scale(1.2);
 }
