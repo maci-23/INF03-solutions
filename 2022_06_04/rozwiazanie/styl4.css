@@ -29,7 +29,8 @@ footer {
     padding: 3px;
 }
 
-table, tr td {
+table, 
+tr td {
     border: 1px solid darkgreen;
     border-collapse: collapse;
 }
@@ -39,7 +40,8 @@ table {
     width: 95%;
 }
 
-td, th {
+td, 
+th {
     padding: 20px 0px 20px 0px
 }
 
