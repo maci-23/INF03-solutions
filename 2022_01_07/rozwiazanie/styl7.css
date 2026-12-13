@@ -2,7 +2,8 @@ body {
     font-family: Helvetica;
 }
 
-header, footer {
+header, 
+footer {
     background-color: rgb(70, 130, 180);
     color: white;
     height: 30px;
