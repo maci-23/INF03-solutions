@@ -12,8 +12,10 @@ Moje rozwiązania zadań praktycznych INF.03 – JavaScript i projekty dodatkowe
   - Zadanie 7 - [Zagraj w kółko i krzyżyk](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_07/rozwiazanie)
   - Zadanie 8 - [Wypożyczalnia gier | PoGRAJmy!](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_08/rozwiazanie)
   - Zadanie 11 - [Atlas drzew](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_11/rozwiazanie)
+  - Zadanie 12 - [Salon rowerowy](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_12/rozwiazanie)
 - Styczeń
   - Zadanie 3 - [Pola figur płaskich](https://github.com/maci-23/INF03-solutions/tree/main/2026_01_03/rozwiazanie)
+  - Zadanie 9 - [Stylizacja paznokci](https://github.com/maci-23/INF03-solutions/tree/main/2026_01_09/rozwiazanie)
   - Zadanie 12 - [Studio tatuaży](https://github.com/maci-23/INF03-solutions/tree/main/2026_01_12/rozwiazanie)
     
 ### 2025
