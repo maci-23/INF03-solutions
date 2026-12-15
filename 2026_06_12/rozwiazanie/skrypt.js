@@ -20,7 +20,7 @@ function obliczRozmiarRamy() {
 
     const rozmiar = Math.round((wzrost.value * wspolczynnik) / 2.54);
 
-    wynik.textContent = "Zalecany rozmiar ramy to: " + rozmiar + " cali";
+    wynik.textContent = `Zalecany rozmiar ramy to: ${rozmiar} cali`;
 }
 
 function wyswietlAktualnaDate() {
