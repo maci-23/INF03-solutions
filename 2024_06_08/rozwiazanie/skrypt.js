@@ -24,5 +24,5 @@ function zatwierdz() {
     const nrTel = document.getElementById("nrTel").value;
     const wybor = document.getElementById("wybor").value;
 
-    console.log(imie + ", " + nazwisko + ", " + dataUr + ", " + ulica + ", " + numer + ", " + miasto + ", " + nrTel + ", " + wybor);
+    console.log(`${imie}, ${nazwisko}, ${dataUr}, ${ulica}, ${numer}, ${miasto}, ${nrTel}, ${wybor}`);
 }
