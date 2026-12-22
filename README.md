@@ -30,6 +30,7 @@ Moje rozwiązania zadań praktycznych INF.03 – JavaScript i projekty dodatkowe
   - Zadanie 2 - [Chat](https://github.com/maci-23/INF03-solutions/tree/main/2024_06_02/rozwiazanie)
   - Zadanie 8 - [Zarejestruj się w sklepie](https://github.com/maci-23/INF03-solutions/tree/main/2024_06_08/rozwiazanie)
   - Zadanie 9 - [Zwiedzamy Polskę](https://github.com/maci-23/INF03-solutions/tree/main/2024_06_09/rozwiazanie)
+  - Zadanie 10 - [Nasz zespół](https://github.com/maci-23/INF03-solutions/tree/main/2024_06_10/rozwiazanie)
   - Zadanie 12 - [Efekty na obrazach](https://github.com/maci-23/INF03-solutions/tree/main/2024_06_12/rozwiazanie)
 
 ### 2022
