@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Restauracja Marchewka</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+
+<body>
+    <header>
+        <section id="lewaNaglowkowa">
+            <h1>Restauracja Marchewka</h1>
+            <h3>Twoje wegetariańskie miejsce na mapie miasta</h3>
+        </section>
+        <section id="prawaNaglowkowa">
+            <img src="img/logo.png" alt="logo">
+        </section>
+    </header>
+    <main>
+        <section id="lewaGlowna">
+            <h4>Twoje zamówienie</h4>
+
+            <ul id="lista"></ul>
+
+            <button type="button" onclick="wyczysc()">Wyczyść</button>
+            <button type="button" onclick="zatwierdz()">Zatwierdź</button>
+        </section>
+        <section id="prawaGlowna">
+            <div class="potrawy" onclick="dodaj('Naleśniki')">
+                <img src="img/nalesniki.webp" alt="Naleśniki">
+
+                <p>Naleśniki</p>
+            </div>
+            <div class="potrawy" onclick="dodaj('Lasagne szpinakowa')">
+                <img src="img/lasagne.webp" alt="Lasagne szpinakowa">
+
+                <p>Lasagne szpinakowa</p>
+            </div>
+            <div class="potrawy" onclick="dodaj('Pieczona marchewka')">
+                <img src="img/marchewka.webp" alt="Pieczona marchewka">
+
+                <p>Pieczona marchewka</p>
+            </div>
+            <div class="potrawy" onclick="dodaj('Wege rosół')">
+                <img src="img/rosol.webp" alt="Wege rosół">
+
+                <p>Wege rosół</p>
+            </div>
+            <div class="potrawy" onclick="dodaj('Tarta szparagowa')">
+                <img src="img/tarta.webp" alt="Tarta szparagowa">
+
+                <p>Tarta szparagowa</p>
+            </div>
+            <div class="potrawy" onclick="dodaj('kompot')">
+                <img src="img/kompot.webp" alt="Kompot">
+
+                <p>Kompot</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Wykonał: maci</p>
+    </footer>
+
+    <script src="skrypt.js"></script>
+</body>
+
+</html>
