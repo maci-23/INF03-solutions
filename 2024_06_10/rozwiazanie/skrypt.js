@@ -5,5 +5,3 @@ function zmienCytat(aktualneId, kolejneId) {
     aktualnyCytat.style.display = "none";    
     kolejnyCytat.style.display = "block";
 }
-
-
