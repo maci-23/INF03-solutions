@@ -11,6 +11,7 @@ Moje rozwiązania zadań praktycznych INF.03 – JavaScript i projekty dodatkowe
   - Zadanie 6 - [Strefa pacjenta](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_06/rozwiazanie)
   - Zadanie 7 - [Zagraj w kółko i krzyżyk](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_07/rozwiazanie)
   - Zadanie 8 - [Wypożyczalnia gier | PoGRAJmy!](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_08/rozwiazanie)
+  - Zadanie 9 - [Restauracja Marchewka](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_09/rozwiazanie)
   - Zadanie 11 - [Atlas drzew](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_11/rozwiazanie)
   - Zadanie 12 - [Salon rowerowy](https://github.com/maci-23/INF03-solutions/tree/main/2026_06_12/rozwiazanie)
 - Styczeń
