@@ -32,7 +32,8 @@ Moje rozwiązania zadań praktycznych INF.03 – JavaScript i projekty dodatkowe
   - Zadanie 9 - [Zwiedzamy Polskę](https://github.com/maci-23/INF03-solutions/tree/main/2024_06_09/rozwiazanie)
   - Zadanie 10 - [Nasz zespół](https://github.com/maci-23/INF03-solutions/tree/main/2024_06_10/rozwiazanie)
   - Zadanie 12 - [Efekty na obrazach](https://github.com/maci-23/INF03-solutions/tree/main/2024_06_12/rozwiazanie)
-
+- Styczeń
+  - Zadanie 5 - [Usługi kosmetyczne](https://github.com/maci-23/INF03-solutions/tree/main/2024_01_05/rozwiazanie)
 ### 2022
 - Czerwiec
   - Zadanie 4 - [Sieci komputerowe](https://github.com/maci-23/INF03-solutions/tree/main/2022_06_04/rozwiazanie)
