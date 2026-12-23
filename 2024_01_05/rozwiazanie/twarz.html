@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Salon kosmetyczny</title>
+    <link rel="stylesheet" href="styl7.css">
+</head>
+
+<body>
+    <section id="lewa1">
+        <h2>Nasza oferta</h2>
+
+        <ol>
+            <li><a href="twarz.html">Oczyszczanie twarzy</a>
+                <ul>
+                    <li>Peeling</li>
+                    <li>Maska</li>
+                </ul>
+            </li>
+            <li>Masaż</li>
+            <li>Makijaż</li>
+        </ol>
+
+        <a href="index.html" id="doGlownej">Strona główna</a>
+    </section>
+    <section id="prawa1">
+        <h1>Usługi kosmetyczne</h1>
+    </section>
+    <section id="prawa2">
+        <h3>Kalkulator ceny wizyty</h3>
+
+        <input type="checkbox" id="peeling">
+        <label for="peeling">Peeling</label><br>
+
+        <input type="checkbox" id="maska">
+        <label for="maska">Maska</label><br>
+
+        <input type="checkbox" id="masaz">
+        <label for="masaz">Masaż twarzy</label><br>
+
+        <input type="checkbox" id="makijaz">
+        <label for="makijaz">Makijaż</label><br>
+
+        <button type="button" onclick="oblicz()">Oblicz cenę</button>
+
+        <p id="wynik"></p>
+    </section>
+    <section id="lewa2">
+        <img src="img/obraz1.jpg" alt="Personel">
+    </section>
+    <footer>
+        <p>Autor: maci</p>
+    </footer>
+
+    <script src="skrypt.js"></script>
+</body>
+
+</html>
