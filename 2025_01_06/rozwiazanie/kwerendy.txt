@@ -2,4 +2,3 @@
 2. SELECT pseudonim, tytul FROM zawodnicy WHERE klasa = "3A" AND tytul != "";
 3. SELECT pseudonim, klasa, ranking FROM zawodnicy ORDER BY ranking ASC LIMIT 10;
 4. SELECT pseudonim, data_zdobycia, DATEDIFF(CURDATE(), data_zdobycia) AS "dni" FROM zawodnicy WHERE tytul != "";
-
