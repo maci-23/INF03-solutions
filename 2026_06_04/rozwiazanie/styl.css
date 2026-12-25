@@ -6,7 +6,8 @@ body {
     background-color: aliceblue;
 }
 
-header, footer {
+header, 
+footer {
     background-color: skyblue;
     text-align: center;
     padding: 1px;
@@ -53,6 +54,8 @@ button {
     margin: 3px 2% 3px 2%;
 }
 
-input, select, option {
+input, 
+select, 
+option {
     margin: 3px;
 }
