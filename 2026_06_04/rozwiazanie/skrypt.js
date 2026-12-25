@@ -18,9 +18,7 @@ function uczestnik() {
     liczbaOsob.disabled = true;
     miejsceWylotu.disabled = true;
 
-    polaWyboru.forEach(pole => {
-        pole.disabled = true;
-    });
+    polaWyboru.forEach(pole => pole.disabled = true);
 }
 
 function rezerwacja() {
@@ -33,15 +31,12 @@ function rezerwacja() {
     liczbaOsob.disabled = false;
     miejsceWylotu.disabled = false;
 
-    polaWyboru.forEach(pole => {
-        pole.disabled = false;
-    });
+    polaWyboru.forEach(pole => pole.disabled = false);
 }
 
 const zdjecieWycieczki = document.querySelector('#zdjecieWycieczki');
 const miejsceWycieczki = document.querySelector('#miejsceWycieczki');
 
-//Obiekt: wycieczki. Właściwości: obraz, miejsca.
 const wycieczki = [
     {obraz: '1.jpg', miejsce: 'Barcelona'},
     {obraz: '2.jpg', miejsce: 'Rzym'},
