@@ -3,7 +3,7 @@ const blokOkna = document.getElementById("okno");
 const obrazOkna = document.getElementById("obrazOkno");
 
 function podmien(miniatura) {
-    obrazGlowny.src = miniatura;
+    obrazGlowny.src = `img/${miniatura}`;
 }
 
 function otworzOkno() {
